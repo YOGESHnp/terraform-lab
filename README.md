@@ -1,2 +1,3 @@
 # terraform-lab
-It contains terraform-managed AWS resources
+
+This directory manages terraform-managed AWS resources
