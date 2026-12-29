@@ -4,7 +4,7 @@ variable "aws_region" {
   default     = "ap-south-1"
 }
 
-variable "iam_username"  {
+variable "iam_username" {
   description = "Name of the IAM user to create"
   type        = string
 }

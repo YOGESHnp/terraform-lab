@@ -14,7 +14,7 @@ resource "aws_iam_user_policy_attachment" "ec2_access" {
 # Block 3: Generates a Console Password for the user
 # Again, referencing "aws_iam_user.this.name" creates an implicit dependency
 resource "aws_iam_user_login_profile" "console" {
-  user                    = aws_iam_user.this.name
+  user                    = aws_iam_user.this.name # user = "test-ec2"
   password_reset_required = true
 
   lifecycle {
